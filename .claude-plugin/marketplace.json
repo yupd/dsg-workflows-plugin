@@ -1,0 +1,20 @@
+{
+    "name": "dsg-workflows",
+    "description": "OpenSpec/OPSX workflow skills and commands for change management — 12 OpenSpec skills (/openspec-*), 11 OPSX commands (/opsx:*), artifact-driven development workflow, change lifecycle management (new/continue/apply/verify/archive).",
+    "owner": {
+        "name": "yupd",
+        "url": "https://github.com/yupd"
+    },
+    "plugins": [
+        {
+            "name": "dsg",
+            "description": "OpenSpec/OPSX workflow skills and commands for change management — 12 OpenSpec skills, 11 OPSX commands, artifact-driven development workflow. v1.0.0: classic OpenSpec workflow + experimental OPSX artifact system.",
+            "version": "1.0.0",
+            "source": "./",
+            "author": {
+                "name": "yupd",
+                "url": "https://github.com/yupd"
+            }
+        }
+    ]
+}

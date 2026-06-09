@@ -1,0 +1,13 @@
+{
+    "name": "workflows",
+    "version": "1.0.0",
+    "description": "OpenSpec/OPSX workflow skills and commands for change management — 12 OpenSpec skills (/openspec-*), 11 OPSX commands (/opsx:*), artifact-driven development workflow, change lifecycle management.",
+    "author": {
+        "name": "yupd",
+        "url": "https://github.com/yupd"
+    },
+    "license": "MIT",
+    "keywords": [
+        "openspec"
+    ]
+}
